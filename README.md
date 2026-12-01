@@ -48,12 +48,12 @@ public class Aditya {
 }
 ```
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Uttaranchal University, Dehradun
-- 💻 Aspiring **Full Stack Developer** passionate about building real-world web applications
-- ☕ Practicing **Data Structures & Algorithms in Java**
-- 🌐 Exploring modern frontend and backend technologies
-- 🤝 Represented **Uttaranchal University as a GeeksforGeeks Campus Ambassador**
-- 🚀 Always interested in learning new technologies and collaborating on development projects
+- 🎓 B.Tech CSE Student at **Uttaranchal University**
+- 💻 Aspiring **Full Stack Developer**
+- ☕ Learning **Java & DSA**
+- 🌐 Exploring **React & Backend Development**
+- 🤝 **GeeksforGeeks Campus Ambassador**
+- 🚀 Building projects and improving every day
 
 ---
 

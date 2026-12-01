@@ -118,15 +118,6 @@ public class Aditya {
 
 ---
 
-## 🚀 Featured Projects
-
-| 🧩 Project | 📝 Description | 🛠️ Tech |
-|-----------|----------------|---------|
-| [**Spam Email Classifier**](https://github.com/pachauriaditya/Spam-Email-Classifier-) | ML model that detects spam emails using classification algorithms | `Python` `Scikit-learn` `Pandas` |
-| [**My Portfolio**](https://github.com/pachauriaditya/My-Portfolio) | Personal portfolio website, fully responsive | `HTML` `CSS` `JavaScript` |
-| **ROAD EYE** | AI road safety platform: pothole reporting, AI analysis, admin dashboard | `AI/ML` `Web` |
-
----
 
 ## 🤝 Let's Connect
 

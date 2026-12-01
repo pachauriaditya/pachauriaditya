@@ -48,12 +48,9 @@ public class Aditya {
 }
 ```
 
-- 🎓 B.Tech CSE Student at **Uttaranchal University**
-- 💻 Aspiring **Full Stack Developer**
-- ☕ Learning **Java & DSA**
-- 🌐 Exploring **React & Backend Development**
-- 🤝 **GeeksforGeeks Campus Ambassador**
-- 🚀 Building projects and improving every day
+
+ **GeeksforGeeks Campus Ambassador**
+
 
 ---
 

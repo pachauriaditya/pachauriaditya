@@ -1,4 +1,4 @@
-````markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:172554,100:06B6D4&height=240&section=header&text=Aditya%20Pachauri&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Java%20DSA%20%7C%20Problem%20Solver&descAlignY=60&descSize=18&descColor=67E8F9" width="100%"/>

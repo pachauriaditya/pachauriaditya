@@ -121,36 +121,6 @@ public class Aditya {
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/pachauriaditya/Spam-Email-Classifier-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pachauriaditya&repo=Spam-Email-Classifier-&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7A7&icon_color=00F7A7" alt="Spam Email Classifier"/>
-</a>
-<a href="https://github.com/pachauriaditya/My-Portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pachauriaditya&repo=My-Portfolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7A7&icon_color=00F7A7" alt="My Portfolio"/>
-</a>
-
-</div>
-
-| 🧩 Project | 📝 Description | 🛠️ Tech |
-|-----------|----------------|---------|
-| **Spam Email Classifier** | ML model that detects spam emails using classification algorithms | `Python` `Scikit-learn` `Pandas` |
-| **My Portfolio** | Personal portfolio website, fully responsive | `HTML` `CSS` `JavaScript` |
-| **ROAD EYE** | AI road safety platform: pothole reporting, AI analysis, admin dashboard | `AI/ML` `Web` |
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=pachauriaditya&theme=onedark&no-frame=true&no-bg=true&margin-w=15&column=7" alt="trophies"/>
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
